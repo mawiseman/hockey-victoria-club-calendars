@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T22:31:52.270Z",
-  "sourcesGeneratedAt": "2026-11-29T22:31:37.482Z",
-  "laddersGeneratedAt": "2026-11-29T22:31:52.099Z",
+  "generatedAt": "2026-12-01T06:31:18.517Z",
+  "sourcesGeneratedAt": "2026-12-01T06:31:05.954Z",
+  "laddersGeneratedAt": "2026-12-01T06:31:18.324Z",
   "teams": [
     {
       "slug": "35plus-masters-nw-league-women",
@@ -357,6 +357,16 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2660356",
           "score": "6-0"
+        },
+        {
+          "round": "Semi Final",
+          "dtstart": "2026-12-04T22:40:00.000Z",
+          "dtend": "2026-12-05T00:10:00.000Z",
+          "home": "ALT",
+          "away": "FHC",
+          "isHome": false,
+          "location": "State Sport Centres, Parkville - IND",
+          "gameId": "2660369"
         }
       ],
       "ladder": [
@@ -409,7 +419,7 @@
           "w": 3,
           "d": 0,
           "l": 4,
-          "bye": 1,
+          "bye": 2,
           "gf": 19,
           "ga": 20,
           "gd": -1,
@@ -1019,6 +1029,16 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2660360",
           "score": "5-3"
+        },
+        {
+          "round": "Semi Final",
+          "dtstart": "2026-12-05T02:00:00.000Z",
+          "dtend": "2026-12-05T03:30:00.000Z",
+          "home": "DON",
+          "away": "FHC",
+          "isHome": false,
+          "location": "State Sport Centres, Parkville - IND",
+          "gameId": "2660373"
         }
       ],
       "ladder": [
@@ -1269,33 +1289,19 @@
         {
           "pos": 3,
           "team": "Essendon Hockey",
-          "p": 8,
+          "p": 7,
           "w": 5,
           "d": 0,
-          "l": 3,
+          "l": 2,
           "bye": 1,
-          "gf": 52,
-          "ga": 34,
-          "gd": 18,
+          "gf": 49,
+          "ga": 30,
+          "gd": 19,
           "pts": 15,
           "isClub": false
         },
         {
           "pos": 4,
-          "team": "Altona 2",
-          "p": 8,
-          "w": 4,
-          "d": 0,
-          "l": 4,
-          "bye": 1,
-          "gf": 38,
-          "ga": 34,
-          "gd": 4,
-          "pts": 12,
-          "isClub": false
-        },
-        {
-          "pos": 5,
           "team": "Footscray Hockey Club Blue",
           "p": 7,
           "w": 3,
@@ -1307,6 +1313,20 @@
           "gd": 2,
           "pts": 10,
           "isClub": true
+        },
+        {
+          "pos": 5,
+          "team": "Altona 2",
+          "p": 7,
+          "w": 3,
+          "d": 0,
+          "l": 4,
+          "bye": 1,
+          "gf": 34,
+          "ga": 31,
+          "gd": 3,
+          "pts": 9,
+          "isClub": false
         },
         {
           "pos": 6,
@@ -1467,6 +1487,16 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2660365",
           "score": "1-7"
+        },
+        {
+          "round": "Semi Final",
+          "dtstart": "2026-12-05T02:50:00.000Z",
+          "dtend": "2026-12-05T04:20:00.000Z",
+          "home": "KBH",
+          "away": "FHC",
+          "isHome": false,
+          "location": "State Sport Centres, Parkville - IND",
+          "gameId": "2660374"
         }
       ],
       "ladder": [
@@ -1501,14 +1531,14 @@
         {
           "pos": 3,
           "team": "Camberwell Hockey Club",
-          "p": 7,
+          "p": 8,
           "w": 4,
           "d": 0,
-          "l": 3,
+          "l": 4,
           "bye": 0,
-          "gf": 27,
-          "ga": 14,
-          "gd": 13,
+          "gf": 29,
+          "ga": 17,
+          "gd": 12,
           "pts": 12,
           "isClub": false
         },
@@ -1543,15 +1573,15 @@
         {
           "pos": 6,
           "team": "Waverley Hockey Club",
-          "p": 7,
-          "w": 2,
+          "p": 8,
+          "w": 3,
           "d": 1,
           "l": 4,
           "bye": 0,
-          "gf": 22,
-          "ga": 33,
-          "gd": -11,
-          "pts": 7,
+          "gf": 25,
+          "ga": 35,
+          "gd": -10,
+          "pts": 10,
           "isClub": false
         },
         {
@@ -1913,15 +1943,15 @@
         {
           "pos": 1,
           "team": "Waverley Hockey Club",
-          "p": 8,
-          "w": 8,
+          "p": 9,
+          "w": 9,
           "d": 0,
           "l": 0,
           "bye": 0,
-          "gf": 85,
+          "gf": 90,
           "ga": 12,
-          "gd": 73,
-          "pts": 24,
+          "gd": 78,
+          "pts": 27,
           "isClub": false
         },
         {
@@ -1941,14 +1971,14 @@
         {
           "pos": 3,
           "team": "Camberwell Hockey Club",
-          "p": 8,
+          "p": 9,
           "w": 5,
           "d": 1,
           "l": 2,
           "bye": 0,
           "gf": 29,
-          "ga": 13,
-          "gd": 16,
+          "ga": 18,
+          "gd": 11,
           "pts": 16,
           "isClub": false
         },
