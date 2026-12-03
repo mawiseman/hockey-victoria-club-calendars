@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T13:37:41.928Z",
-  "sourcesGeneratedAt": "2026-12-02T13:37:26.160Z",
-  "laddersGeneratedAt": "2026-12-02T13:37:41.718Z",
+  "generatedAt": "2026-12-03T17:55:43.574Z",
+  "sourcesGeneratedAt": "2026-12-03T17:55:31.980Z",
+  "laddersGeneratedAt": "2026-12-03T17:55:43.431Z",
   "teams": [
     {
       "slug": "35plus-masters-nw-league-women",
@@ -47,7 +47,8 @@
           "away": "FHC",
           "isHome": false,
           "location": "State Sport Centres, Parkville - IND",
-          "gameId": "2659601"
+          "gameId": "2659601",
+          "score": "0-0"
         },
         {
           "round": 4,
@@ -96,13 +97,9 @@
         },
         {
           "round": 9,
-          "dtstart": "2026-12-08T10:20:00.000Z",
-          "dtend": "2026-12-08T11:20:00.000Z",
-          "home": "BRU",
-          "away": "FHC",
-          "isHome": false,
-          "location": "State Sport Centres, Parkville - IND",
-          "gameId": "2659633"
+          "dtstart": "2026-12-07T13:00:00.000Z",
+          "dtend": "2026-12-07T14:00:00.000Z",
+          "isBye": true
         }
       ],
       "ladder": [
@@ -193,15 +190,15 @@
         {
           "pos": 7,
           "team": "Camberwell Hockey Club",
-          "p": 7,
+          "p": 8,
           "w": 2,
-          "d": 0,
+          "d": 1,
           "l": 5,
           "bye": 0,
           "gf": 13,
           "ga": 22,
           "gd": -9,
-          "pts": 6,
+          "pts": 7,
           "isClub": false
         },
         {
@@ -235,15 +232,15 @@
         {
           "pos": 10,
           "team": "Footscray Hockey Club Red",
-          "p": 5,
+          "p": 6,
           "w": 1,
-          "d": 0,
+          "d": 1,
           "l": 4,
           "bye": 2,
           "gf": 6,
           "ga": 38,
           "gd": -32,
-          "pts": 3,
+          "pts": 4,
           "isClub": true
         },
         {
