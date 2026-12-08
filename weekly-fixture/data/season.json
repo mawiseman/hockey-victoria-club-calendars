@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T22:41:01.890Z",
-  "sourcesGeneratedAt": "2026-12-06T22:40:47.365Z",
-  "laddersGeneratedAt": "2026-12-06T22:41:01.759Z",
+  "generatedAt": "2026-12-08T04:51:50.586Z",
+  "sourcesGeneratedAt": "2026-12-08T04:51:37.008Z",
+  "laddersGeneratedAt": "2026-12-08T04:51:50.197Z",
   "teams": [
     {
       "slug": "35plus-masters-nw-league-women",
@@ -366,6 +366,12 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2660369",
           "score": "2-0"
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-11T13:00:00.000Z",
+          "dtend": "2026-12-11T14:30:00.000Z",
+          "isBye": true
         }
       ],
       "ladder": [
@@ -446,7 +452,7 @@
           "w": 1,
           "d": 1,
           "l": 6,
-          "bye": 1,
+          "bye": 2,
           "gf": 9,
           "ga": 34,
           "gd": -25,
@@ -568,6 +574,16 @@
           "isHome": false,
           "location": "Victoria University (Footscray) - VU - Indoor",
           "gameId": null
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-11T21:30:00.000Z",
+          "dtend": "2026-12-11T23:00:00.000Z",
+          "home": "WER",
+          "away": "FHC",
+          "isHome": false,
+          "location": "Victoria University (Footscray) - VU - Indoor",
+          "gameId": null
         }
       ],
       "ladder": [
@@ -662,7 +678,7 @@
           "w": 1,
           "d": 0,
           "l": 5,
-          "bye": 2,
+          "bye": 3,
           "gf": 11,
           "ga": 41,
           "gd": -30,
@@ -783,6 +799,16 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2659923",
           "score": "0-2"
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-12T23:30:00.000Z",
+          "dtend": "2026-12-13T01:00:00.000Z",
+          "home": "WAV",
+          "away": "FHC",
+          "isHome": false,
+          "location": "State Sport Centres, Parkville - IND",
+          "gameId": "2660427"
         }
       ],
       "ladder": [
@@ -1040,6 +1066,16 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2660373",
           "score": "1-9"
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-11T23:35:00.000Z",
+          "dtend": "2026-12-12T01:05:00.000Z",
+          "home": "SUHC",
+          "away": "FHC",
+          "isHome": false,
+          "location": "State Sport Centres, Parkville - IND",
+          "gameId": "2660381"
         }
       ],
       "ladder": [
@@ -1256,6 +1292,16 @@
           "isHome": false,
           "location": "Victoria University (Footscray) - VU - Indoor",
           "gameId": null
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-12T03:30:00.000Z",
+          "dtend": "2026-12-12T05:00:00.000Z",
+          "home": "ESS",
+          "away": "FHC",
+          "isHome": false,
+          "location": "Victoria University (Footscray) - VU - Indoor",
+          "gameId": null
         }
       ],
       "ladder": [
@@ -1378,7 +1424,7 @@
           "w": 1,
           "d": 0,
           "l": 6,
-          "bye": 1,
+          "bye": 2,
           "gf": 12,
           "ga": 69,
           "gd": -57,
@@ -1499,6 +1545,16 @@
           "location": "State Sport Centres, Parkville - IND",
           "gameId": "2660374",
           "score": "4-6"
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-12T05:30:00.000Z",
+          "dtend": "2026-12-12T07:00:00.000Z",
+          "home": "SUHC",
+          "away": "FHC",
+          "isHome": false,
+          "location": "State Sport Centres, Parkville - IND",
+          "gameId": "2660388"
         }
       ],
       "ladder": [
@@ -1715,6 +1771,16 @@
           "isHome": false,
           "location": "Victoria University (Footscray) - VU - Indoor",
           "gameId": null
+        },
+        {
+          "round": 10,
+          "dtstart": "2026-12-12T06:55:00.000Z",
+          "dtend": "2026-12-12T08:25:00.000Z",
+          "home": "PEGS 1",
+          "away": "FHC",
+          "isHome": false,
+          "location": "Victoria University (Footscray) - VU - Indoor",
+          "gameId": null
         }
       ],
       "ladder": [
@@ -1809,7 +1875,7 @@
           "w": 1,
           "d": 0,
           "l": 7,
-          "bye": 1,
+          "bye": 2,
           "gf": 17,
           "ga": 83,
           "gd": -66,
@@ -2002,15 +2068,15 @@
         {
           "pos": 5,
           "team": "KBH Brumbies Hockey Club",
-          "p": 9,
-          "w": 4,
+          "p": 10,
+          "w": 5,
           "d": 0,
           "l": 5,
           "bye": 0,
-          "gf": 39,
+          "gf": 44,
           "ga": 23,
-          "gd": 16,
-          "pts": 12,
+          "gd": 21,
+          "pts": 15,
           "isClub": false
         },
         {
@@ -2044,14 +2110,14 @@
         {
           "pos": 8,
           "team": "Doncaster Hockey Club",
-          "p": 9,
+          "p": 10,
           "w": 0,
           "d": 0,
           "l": 9,
           "bye": 0,
           "gf": 1,
-          "ga": 81,
-          "gd": -80,
+          "ga": 86,
+          "gd": -85,
           "pts": 0,
           "isClub": false
         }
