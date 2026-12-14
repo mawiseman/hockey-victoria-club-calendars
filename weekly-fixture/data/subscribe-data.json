@@ -1,8 +1,8 @@
 {
   "clubName": "Footscray",
-  "generatedAt": "2026-12-13T06:16:56.849Z",
-  "totalCompetitions": 3,
-  "allCompetitionsEmbedUrl": "https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Australia%2FMelbourne&showPrint=0&showTz=0&src=ebb91493d744002079302c02438dcf976589bd0a61e3106eb24ceea5a06945e9%40group.calendar.google.com&src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com&src=89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3%40group.calendar.google.com&src=c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9%40group.calendar.google.com&color=%23616161&color=%23285F9B&color=%23D50000&color=%23D50000",
+  "generatedAt": "2026-12-14T06:08:19.051Z",
+  "totalCompetitions": 1,
+  "allCompetitionsEmbedUrl": "https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Australia%2FMelbourne&showPrint=0&showTz=0&src=ebb91493d744002079302c02438dcf976589bd0a61e3106eb24ceea5a06945e9%40group.calendar.google.com&src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com&color=%23616161&color=%23285F9B",
   "categories": [
     {
       "key": "midweek",
@@ -19,31 +19,6 @@
           "competitionUrl": "https://www.hockeyvictoria.org.au/games/27632/44251",
           "publicUrl": "https://calendar.google.com/calendar/embed?src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com",
           "icalUrl": "https://calendar.google.com/calendar/ical/8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com/public/basic.ics"
-        }
-      ]
-    },
-    {
-      "key": "juniors",
-      "label": "Juniors",
-      "combinedEmbedUrl": "https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Australia%2FMelbourne&showPrint=0&showTz=0&src=ebb91493d744002079302c02438dcf976589bd0a61e3106eb24ceea5a06945e9%40group.calendar.google.com&src=89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3%40group.calendar.google.com&src=c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9%40group.calendar.google.com&color=%23616161&color=%23D50000&color=%23D50000",
-      "categoryCalendar": {
-        "publicUrl": "https://calendar.google.com/calendar/embed?src=e51abc54e91fafc6de042beb99a9b096940eae72ffbcfd48f76e622da6e1ce57%40group.calendar.google.com",
-        "icalUrl": "https://calendar.google.com/calendar/ical/e51abc54e91fafc6de042beb99a9b096940eae72ffbcfd48f76e622da6e1ce57%40group.calendar.google.com/public/basic.ics"
-      },
-      "competitions": [
-        {
-          "name": "Under 16 Girl",
-          "fixtureUrl": "https://www.hockeyvictoria.org.au/games/team/27631/445030",
-          "competitionUrl": "https://www.hockeyvictoria.org.au/games/27631/39710",
-          "publicUrl": "https://calendar.google.com/calendar/embed?src=89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3%40group.calendar.google.com",
-          "icalUrl": "https://calendar.google.com/calendar/ical/89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3%40group.calendar.google.com/public/basic.ics"
-        },
-        {
-          "name": "Under 12 Girl",
-          "fixtureUrl": "https://www.hockeyvictoria.org.au/games/team/27631/444960",
-          "competitionUrl": "https://www.hockeyvictoria.org.au/games/27631/39708",
-          "publicUrl": "https://calendar.google.com/calendar/embed?src=c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9%40group.calendar.google.com",
-          "icalUrl": "https://calendar.google.com/calendar/ical/c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9%40group.calendar.google.com/public/basic.ics"
         }
       ]
     }

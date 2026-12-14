@@ -110,14 +110,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39704",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:24.070Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "2e4cc292a47d6a34cdaa65326d0a231ccaee3aa822d118fd6096b98ab2eb25f9@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=2e4cc292a47d6a34cdaa65326d0a231ccaee3aa822d118fd6096b98ab2eb25f9%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/2e4cc292a47d6a34cdaa65326d0a231ccaee3aa822d118fd6096b98ab2eb25f9%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 12 Division 1 - Mixed",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-14T06:07:42.605Z"
     },
     {
       "name": "Under 12 Division 2 NW - Mixed",
@@ -154,7 +155,7 @@
       }
     }
   ],
-  "lastStatusUpdate": "2026-12-13T06:16:32.488Z",
-  "activeCompetitions": 9,
-  "inactiveCompetitions": 0
+  "lastStatusUpdate": "2026-12-14T06:07:44.591Z",
+  "activeCompetitions": 8,
+  "inactiveCompetitions": 1
 }
