@@ -1,26 +1,7 @@
 {
   "clubName": "Footscray",
-  "generatedAt": "2026-12-15T12:30:26.729Z",
-  "totalCompetitions": 1,
-  "allCompetitionsEmbedUrl": "https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Australia%2FMelbourne&showPrint=0&showTz=0&src=ebb91493d744002079302c02438dcf976589bd0a61e3106eb24ceea5a06945e9%40group.calendar.google.com&src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com&color=%23616161&color=%23285F9B",
-  "categories": [
-    {
-      "key": "midweek",
-      "label": "Midweek",
-      "combinedEmbedUrl": "https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Australia%2FMelbourne&showPrint=0&showTz=0&src=ebb91493d744002079302c02438dcf976589bd0a61e3106eb24ceea5a06945e9%40group.calendar.google.com&src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com&color=%23616161&color=%23285F9B",
-      "categoryCalendar": {
-        "publicUrl": "https://calendar.google.com/calendar/embed?src=ff62bd129a3ca5a8e18c77f3145fa5e4f3ee075ea385570696b2be3e8d8464af%40group.calendar.google.com",
-        "icalUrl": "https://calendar.google.com/calendar/ical/ff62bd129a3ca5a8e18c77f3145fa5e4f3ee075ea385570696b2be3e8d8464af%40group.calendar.google.com/public/basic.ics"
-      },
-      "competitions": [
-        {
-          "name": "35+ Masters NW League - Women",
-          "fixtureUrl": "https://www.hockeyvictoria.org.au/games/team/27632/444915",
-          "competitionUrl": "https://www.hockeyvictoria.org.au/games/27632/44251",
-          "publicUrl": "https://calendar.google.com/calendar/embed?src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com",
-          "icalUrl": "https://calendar.google.com/calendar/ical/8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com/public/basic.ics"
-        }
-      ]
-    }
-  ]
+  "generatedAt": "2026-12-16T07:40:19.068Z",
+  "totalCompetitions": 0,
+  "allCompetitionsEmbedUrl": null,
+  "categories": []
 }
