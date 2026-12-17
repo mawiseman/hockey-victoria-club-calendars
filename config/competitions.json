@@ -8,14 +8,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27632/44251",
       "matchDuration": 60,
       "scrapedAt": "2026-09-26T00:12:19.404Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/8a71f8a503b7af1c40a17860c2bf83907aeb6d7394f7c31d507d917f46bf19b2%40group.calendar.google.com/public/basic.ics",
         "title": "FHC 35+ Masters NW League - Women",
         "createdAt": "2026-09-26T01:42:58.851Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:29.238Z"
     },
     {
       "name": "Under 16 Division 1 - Mixed",
@@ -25,14 +26,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39706",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:29.042Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "1745a595472afa2f9166d1f43f2828731782fe7b80e1d2f01286d610b44c2ce3@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=1745a595472afa2f9166d1f43f2828731782fe7b80e1d2f01286d610b44c2ce3%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/1745a595472afa2f9166d1f43f2828731782fe7b80e1d2f01286d610b44c2ce3%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 16 Division 1 - Mixed",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:29.438Z"
     },
     {
       "name": "Under 16 Division 2 NW - Mixed",
@@ -42,14 +44,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39717",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:38.397Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "8f5a3c3ebeccdaa04e4e400d4072e00f4becbbbd53a4abfcbecd2c6534db2920@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=8f5a3c3ebeccdaa04e4e400d4072e00f4becbbbd53a4abfcbecd2c6534db2920%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/8f5a3c3ebeccdaa04e4e400d4072e00f4becbbbd53a4abfcbecd2c6534db2920%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 16 Division 2 NW - Mixed",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:29.687Z"
     },
     {
       "name": "Under 16 Girl",
@@ -59,14 +62,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39710",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:33.473Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/89bb2072c2698b70c83d80ee84013c2c1e51908112ba65b38432f1962bcc7ce3%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 16 Girl",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:29.928Z"
     },
     {
       "name": "Under 14 Division 1 - Mixed",
@@ -76,14 +80,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39705",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:24.160Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "89cd67d2a4f9ecbcecfda37500d644867760157e24eeedae1c093c38f2938c74@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=89cd67d2a4f9ecbcecfda37500d644867760157e24eeedae1c093c38f2938c74%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/89cd67d2a4f9ecbcecfda37500d644867760157e24eeedae1c093c38f2938c74%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 14 Division 1 - Mixed",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:30.164Z"
     },
     {
       "name": "Under 14 Division 2 NW - Mixed",
@@ -93,14 +98,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39716",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:33.470Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "8ed2def754823c58f1828c9edff4ec99c5754f586ae5c812a31d1f9cfebcad50@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=8ed2def754823c58f1828c9edff4ec99c5754f586ae5c812a31d1f9cfebcad50%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/8ed2def754823c58f1828c9edff4ec99c5754f586ae5c812a31d1f9cfebcad50%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 14 Division 2 NW - Mixed",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:30.411Z"
     },
     {
       "name": "Under 12 Division 1 - Mixed",
@@ -128,14 +134,15 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39715",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:33.731Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "00a15ba32ecab8ae846b2b83894eaa116d504d4c5805389551a35da88d04bcaa@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=00a15ba32ecab8ae846b2b83894eaa116d504d4c5805389551a35da88d04bcaa%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/00a15ba32ecab8ae846b2b83894eaa116d504d4c5805389551a35da88d04bcaa%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 12 Division 2 NW - Mixed",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:30.896Z"
     },
     {
       "name": "Under 12 Girl",
@@ -145,17 +152,18 @@
       "ladderUrl": "https://www.hockeyvictoria.org.au/pointscore/27631/39708",
       "matchDuration": 90,
       "scrapedAt": "2026-09-26T00:12:28.838Z",
-      "isActive": true,
+      "isActive": false,
       "googleCalendar": {
         "calendarId": "c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9@group.calendar.google.com",
         "publicUrl": "https://calendar.google.com/calendar/embed?src=c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9%40group.calendar.google.com",
         "icalUrl": "https://calendar.google.com/calendar/ical/c5b2161a3fcd3389e17e45fe778addb5a180910bcce4cb7f846c8593c6012bd9%40group.calendar.google.com/public/basic.ics",
         "title": "FHC Under 12 Girl",
         "createdAt": "2026-09-26T01:42:58.852Z"
-      }
+      },
+      "statusUpdatedAt": "2026-12-17T04:41:31.185Z"
     }
   ],
-  "lastStatusUpdate": "2026-12-16T07:39:49.311Z",
-  "activeCompetitions": 8,
-  "inactiveCompetitions": 1
+  "lastStatusUpdate": "2026-12-17T04:41:31.185Z",
+  "activeCompetitions": 0,
+  "inactiveCompetitions": 9
 }
